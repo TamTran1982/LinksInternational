@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-27T21:52:29 ICT" name="Test Web Project" finished-at="2025-08-27T21:52:41 ICT" duration-ms="11805">
+    <groups>
+    </groups>
+    <test started-at="2025-08-27T21:52:29 ICT" name="Run test scripts on Chrome" finished-at="2025-08-27T21:52:41 ICT" duration-ms="11805">
+      <class name="web.testscript.TestScriptForWeb">
+        <test-method is-config="true" signature="beforeClass(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:web.testscript.TestScriptForWeb@5b799640]" started-at="2025-08-27T21:52:29 ICT" name="beforeClass" finished-at="2025-08-27T21:52:32 ICT" duration-ms="3113" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[https://www.saucedemo.com/]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[99.0]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClass -->
+        <test-method signature="TC_01_CheckWhenLoginFail()[pri:0, instance:web.testscript.TestScriptForWeb@5b799640]" started-at="2025-08-27T21:52:32 ICT" name="TC_01_CheckWhenLoginFail" finished-at="2025-08-27T21:52:34 ICT" duration-ms="1507" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_01_CheckWhenLoginFail -->
+        <test-method signature="TC_02_CheckWhenLoginSucc()[pri:0, instance:web.testscript.TestScriptForWeb@5b799640]" started-at="2025-08-27T21:52:34 ICT" name="TC_02_CheckWhenLoginSucc" finished-at="2025-08-27T21:52:35 ICT" duration-ms="1390" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_02_CheckWhenLoginSucc -->
+        <test-method signature="TC_03_CheckProductsListExist()[pri:0, instance:web.testscript.TestScriptForWeb@5b799640]" started-at="2025-08-27T21:52:35 ICT" name="TC_03_CheckProductsListExist" finished-at="2025-08-27T21:52:36 ICT" duration-ms="1049" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_03_CheckProductsListExist -->
+        <test-method signature="TC_05_CheckViewProductDetails()[pri:0, instance:web.testscript.TestScriptForWeb@5b799640]" started-at="2025-08-27T21:52:36 ICT" name="TC_05_CheckViewProductDetails" finished-at="2025-08-27T21:52:39 ICT" duration-ms="3166" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_05_CheckViewProductDetails -->
+        <test-method signature="TC_06_CheckAddMultipleItemsToCart()[pri:0, instance:web.testscript.TestScriptForWeb@5b799640]" started-at="2025-08-27T21:52:39 ICT" name="TC_06_CheckAddMultipleItemsToCart" finished-at="2025-08-27T21:52:41 ICT" duration-ms="1330" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_06_CheckAddMultipleItemsToCart -->
+        <test-method is-config="true" signature="afterClass(java.lang.String)[pri:0, instance:web.testscript.TestScriptForWeb@5b799640]" started-at="2025-08-27T21:52:41 ICT" name="afterClass" finished-at="2025-08-27T21:52:41 ICT" duration-ms="185" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClass -->
+      </class> <!-- web.testscript.TestScriptForWeb -->
+    </test> <!-- Run test scripts on Chrome -->
+  </suite> <!-- Test Web Project -->
+</testng-results>

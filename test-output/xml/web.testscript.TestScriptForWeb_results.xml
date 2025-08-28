@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Run test scripts on Chrome"
+           tests="5"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="8.442">
+  <properties />
+  
+  
+            <testcase name="TC_02_CheckWhenLoginSucc" time="1.390" classname="web.testscript.TestScriptForWeb" />
+                <testcase name="TC_05_CheckViewProductDetails" time="3.166" classname="web.testscript.TestScriptForWeb" />
+                <testcase name="TC_06_CheckAddMultipleItemsToCart" time="1.330" classname="web.testscript.TestScriptForWeb" />
+                <testcase name="TC_01_CheckWhenLoginFail" time="1.507" classname="web.testscript.TestScriptForWeb" />
+                <testcase name="TC_03_CheckProductsListExist" time="1.049" classname="web.testscript.TestScriptForWeb" />
+      
+</testsuite>
